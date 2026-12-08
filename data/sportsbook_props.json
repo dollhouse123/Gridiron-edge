@@ -1,14 +1,14 @@
 {
   "source": "SportsGameOdds",
-  "updated_at": "2026-12-07T07:57:30.498836+00:00",
+  "updated_at": "2026-12-08T01:54:40.369693+00:00",
   "status": "ok",
   "players": {
     "gibbs": {
       "market_name": "Jahmyr Gibbs Rushing Yards Over/Under",
       "stat": "rushing_yards",
-      "consensus_line": 113.5,
-      "fair_line": 113.5,
-      "book_consensus_line": 113.5,
+      "consensus_line": 109.5,
+      "fair_line": 109.5,
+      "book_consensus_line": 109.5,
       "fair_odds": "+100",
       "book_odds": "+100",
       "books": [],
@@ -18,8 +18,8 @@
     "goff": {
       "market_name": "Jared Goff Passing Yards Over/Under",
       "stat": "passing_yards",
-      "consensus_line": 266.5,
-      "fair_line": 266.5,
+      "consensus_line": 268.5,
+      "fair_line": 268.5,
       "book_consensus_line": 266.5,
       "fair_odds": "+100",
       "book_odds": "+100",
@@ -42,9 +42,9 @@
     "allen": {
       "market_name": "Josh Allen Passing Yards Over/Under",
       "stat": "passing_yards",
-      "consensus_line": 247.5,
-      "fair_line": 247.5,
-      "book_consensus_line": 247.5,
+      "consensus_line": 237.0,
+      "fair_line": 237.0,
+      "book_consensus_line": 240.5,
       "fair_odds": "+100",
       "book_odds": "+100",
       "books": [],
