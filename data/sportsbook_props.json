@@ -1,46 +1,89 @@
 {
   "source": "SportsGameOdds",
-  "updated_at": "2026-12-08T18:10:45.600510+00:00",
+  "updated_at": "2026-12-09T11:10:24.595684+00:00",
   "status": "ok",
   "players": {
     "gibbs": {
       "market_name": "Jahmyr Gibbs Rushing Yards Over/Under",
       "stat": "rushing_yards",
-      "consensus_line": 109.5,
-      "fair_line": 109.5,
-      "book_consensus_line": 109.5,
-      "fair_odds": "+100",
-      "book_odds": "+100",
-      "books": [],
+      "consensus_line": 99.5,
+      "fair_line": 99.5,
+      "book_consensus_line": 94.5,
+      "fair_odds": "+134",
+      "book_odds": "-114",
+      "books": [
+        {
+          "book": "betmgm",
+          "line": 99.5,
+          "odds": "-105",
+          "updated_at": "2026-12-09T11:08:45.622Z"
+        },
+        {
+          "book": "bovada",
+          "line": 94.5,
+          "odds": "-115",
+          "updated_at": "2026-12-09T10:45:59.000Z"
+        },
+        {
+          "book": "caesars",
+          "line": 94.5,
+          "odds": "-114",
+          "updated_at": "2026-12-09T10:55:21.000Z"
+        },
+        {
+          "book": "draftkings",
+          "line": 94.5,
+          "odds": "-113",
+          "updated_at": "2026-12-09T11:10:09.992Z"
+        },
+        {
+          "book": "espnbet",
+          "line": 94.5,
+          "odds": "-120",
+          "updated_at": "2026-12-09T10:46:40.000Z"
+        }
+      ],
       "event_id": "VqnWSzRq35pp9hj1tZdo",
       "start_time": null
     },
     "goff": {
       "market_name": "Jared Goff Passing Yards Over/Under",
       "stat": "passing_yards",
-      "consensus_line": 284.5,
-      "fair_line": 284.5,
-      "book_consensus_line": 275.5,
-      "fair_odds": "+104",
-      "book_odds": "-117",
+      "consensus_line": 285.5,
+      "fair_line": 285.5,
+      "book_consensus_line": 285.5,
+      "fair_odds": "+102",
+      "book_odds": "-118",
       "books": [
         {
-          "book": "caesars",
-          "line": 275.5,
+          "book": "betmgm",
+          "line": 299.5,
+          "odds": "+130",
+          "updated_at": "2026-12-09T11:08:45.622Z"
+        },
+        {
+          "book": "bovada",
+          "line": 285.5,
           "odds": "-115",
-          "updated_at": "2026-12-08T17:41:46.000Z"
+          "updated_at": "2026-12-09T10:45:59.000Z"
+        },
+        {
+          "book": "caesars",
+          "line": 284.5,
+          "odds": "-115",
+          "updated_at": "2026-12-09T10:55:20.000Z"
+        },
+        {
+          "book": "draftkings",
+          "line": 285.5,
+          "odds": "-111",
+          "updated_at": "2026-12-09T11:10:09.992Z"
         },
         {
           "book": "espnbet",
-          "line": 275.5,
-          "odds": "-120",
-          "updated_at": "2026-12-08T17:41:52.000Z"
-        },
-        {
-          "book": "fanduel",
-          "line": 281.5,
-          "odds": "-114",
-          "updated_at": "2026-12-08T18:10:02.199Z"
+          "line": 284.5,
+          "odds": "-115",
+          "updated_at": "2026-12-09T10:57:58.000Z"
         }
       ],
       "event_id": "VqnWSzRq35pp9hj1tZdo",
@@ -49,17 +92,41 @@
     "amon": {
       "market_name": "Amon-Ra St. Brown Receiving Yards Over/Under",
       "stat": "receiving_yards",
-      "consensus_line": 83.5,
-      "fair_line": 83.5,
-      "book_consensus_line": 78.5,
-      "fair_odds": "+100",
-      "book_odds": "+100",
+      "consensus_line": 89.5,
+      "fair_line": 89.5,
+      "book_consensus_line": 83.5,
+      "fair_odds": "+144",
+      "book_odds": "-110",
       "books": [
         {
-          "book": "fanduel",
+          "book": "betmgm",
+          "line": 74.5,
+          "odds": "-175",
+          "updated_at": "2026-12-09T11:08:45.622Z"
+        },
+        {
+          "book": "bovada",
+          "line": 81.5,
+          "odds": "-115",
+          "updated_at": "2026-12-09T10:45:59.000Z"
+        },
+        {
+          "book": "caesars",
+          "line": 81.5,
+          "odds": "-115",
+          "updated_at": "2026-12-09T10:55:20.000Z"
+        },
+        {
+          "book": "draftkings",
+          "line": 81.5,
+          "odds": "-110",
+          "updated_at": "2026-12-09T11:10:09.992Z"
+        },
+        {
+          "book": "espnbet",
           "line": 83.5,
-          "odds": "-114",
-          "updated_at": "2026-12-08T18:10:02.199Z"
+          "odds": "-110",
+          "updated_at": "2026-12-09T10:57:58.000Z"
         }
       ],
       "event_id": "VqnWSzRq35pp9hj1tZdo",
@@ -70,39 +137,39 @@
       "stat": "passing_yards",
       "consensus_line": 229.5,
       "fair_line": 229.5,
-      "book_consensus_line": 225.5,
-      "fair_odds": "+114",
-      "book_odds": "-114",
+      "book_consensus_line": 224.5,
+      "fair_odds": "+132",
+      "book_odds": "-113",
       "books": [
+        {
+          "book": "betmgm",
+          "line": 199.5,
+          "odds": "-210",
+          "updated_at": "2026-12-09T11:08:45.622Z"
+        },
         {
           "book": "bovada",
           "line": 224.5,
           "odds": "-115",
-          "updated_at": "2026-12-08T17:41:04.000Z"
+          "updated_at": "2026-12-09T10:47:14.000Z"
         },
         {
           "book": "caesars",
-          "line": 225.5,
+          "line": 219.5,
           "odds": "-114",
-          "updated_at": "2026-12-08T17:44:51.000Z"
+          "updated_at": "2026-12-09T11:03:44.000Z"
         },
         {
           "book": "draftkings",
           "line": 224.5,
-          "odds": "-111",
-          "updated_at": "2026-12-08T18:10:32.446Z"
+          "odds": "-113",
+          "updated_at": "2026-12-09T11:10:09.992Z"
         },
         {
           "book": "espnbet",
-          "line": 225.5,
-          "odds": "-115",
-          "updated_at": "2026-12-08T17:46:32.000Z"
-        },
-        {
-          "book": "fanduel",
-          "line": 226.5,
-          "odds": "-114",
-          "updated_at": "2026-12-08T18:10:02.199Z"
+          "line": 224.5,
+          "odds": "-105",
+          "updated_at": "2026-12-09T10:59:32.000Z"
         }
       ],
       "event_id": "H7T7IAdw7rKxu562cS4b",
