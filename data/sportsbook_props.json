@@ -1,6 +1,6 @@
 {
   "source": "SportsGameOdds",
-  "updated_at": "2026-12-23T13:37:57.114626+00:00",
+  "updated_at": "2026-12-23T22:51:28.304236+00:00",
   "status": "ok",
   "players": {
     "gibbs": {
@@ -9,44 +9,44 @@
       "consensus_line": 110.5,
       "fair_line": 110.5,
       "book_consensus_line": 109.5,
-      "fair_odds": "+119",
+      "fair_odds": "+109",
       "book_odds": "-114",
       "books": [
         {
           "book": "betmgm",
           "line": 107.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:37:45.044Z"
+          "updated_at": "2026-12-23T22:51:05.378Z"
         },
         {
           "book": "bovada",
           "line": 109.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:20:05.000Z"
+          "updated_at": "2026-12-23T22:48:13.000Z"
         },
         {
           "book": "caesars",
-          "line": 108.5,
+          "line": 109.5,
           "odds": "-114",
-          "updated_at": "2026-12-23T13:28:44.000Z"
+          "updated_at": "2026-12-23T22:49:58.000Z"
         },
         {
           "book": "draftkings",
           "line": 109.5,
-          "odds": "-112",
-          "updated_at": "2026-12-23T13:37:51.649Z"
+          "odds": "-114",
+          "updated_at": "2026-12-23T22:51:14.211Z"
         },
         {
           "book": "espnbet",
           "line": 109.5,
           "odds": "-120",
-          "updated_at": "2026-12-23T13:33:29.000Z"
+          "updated_at": "2026-12-23T22:49:12.000Z"
         },
         {
           "book": "fanduel",
           "line": 109.5,
           "odds": "-114",
-          "updated_at": "2026-12-23T13:37:24.297Z"
+          "updated_at": "2026-12-23T22:51:19.651Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -65,37 +65,68 @@
           "book": "betmgm",
           "line": 262.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:37:45.044Z"
+          "updated_at": "2026-12-23T22:51:05.378Z"
         },
         {
           "book": "bovada",
-          "line": 255.5,
+          "line": 256.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:20:05.000Z"
+          "updated_at": "2026-12-23T22:48:13.000Z"
         },
         {
           "book": "caesars",
-          "line": 256.5,
+          "line": 257.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:28:45.000Z"
+          "updated_at": "2026-12-23T22:49:58.000Z"
         },
         {
           "book": "draftkings",
-          "line": 255.5,
-          "odds": "-113",
-          "updated_at": "2026-12-23T13:37:51.649Z"
+          "line": 256.5,
+          "odds": "-111",
+          "updated_at": "2026-12-23T22:51:14.211Z"
         },
         {
           "book": "espnbet",
           "line": 259.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:33:29.000Z"
+          "updated_at": "2026-12-23T22:49:12.000Z"
         },
         {
           "book": "fanduel",
           "line": 257.5,
           "odds": "-114",
-          "updated_at": "2026-12-23T13:37:24.297Z"
+          "updated_at": "2026-12-23T22:51:19.651Z"
+        }
+      ],
+      "event_id": "RuT8b755og1TqdrudvA2",
+      "start_time": null
+    },
+    "amon": {
+      "market_name": "Amon-Ra St. Brown Receiving Yards Over/Under",
+      "stat": "receiving_yards",
+      "consensus_line": 79.5,
+      "fair_line": 79.5,
+      "book_consensus_line": 74.5,
+      "fair_odds": "+140",
+      "book_odds": "-114",
+      "books": [
+        {
+          "book": "caesars",
+          "line": 74.5,
+          "odds": "-114",
+          "updated_at": "2026-12-23T22:49:58.000Z"
+        },
+        {
+          "book": "espnbet",
+          "line": 74.5,
+          "odds": "-120",
+          "updated_at": "2026-12-23T22:49:12.000Z"
+        },
+        {
+          "book": "fanduel",
+          "line": 74.5,
+          "odds": "-114",
+          "updated_at": "2026-12-23T22:51:19.651Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -106,45 +137,45 @@
       "stat": "passing_yards",
       "consensus_line": 241.5,
       "fair_line": 241.5,
-      "book_consensus_line": 236.5,
-      "fair_odds": "+106",
+      "book_consensus_line": 235.5,
+      "fair_odds": "+103",
       "book_odds": "-114",
       "books": [
         {
           "book": "betmgm",
-          "line": 233.5,
-          "odds": "-115",
-          "updated_at": "2026-12-23T13:37:45.071Z"
+          "line": 231.5,
+          "odds": "-125",
+          "updated_at": "2026-12-23T22:51:05.300Z"
         },
         {
           "book": "bovada",
-          "line": 238.5,
+          "line": 240.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:34:59.000Z"
+          "updated_at": "2026-12-23T22:49:27.000Z"
         },
         {
           "book": "caesars",
           "line": 236.5,
           "odds": "-115",
-          "updated_at": "2026-12-23T13:35:34.000Z"
+          "updated_at": "2026-12-23T22:26:14.000Z"
         },
         {
           "book": "draftkings",
-          "line": 238.5,
-          "odds": "-113",
-          "updated_at": "2026-12-23T13:37:51.440Z"
+          "line": 240.5,
+          "odds": "-111",
+          "updated_at": "2026-12-23T22:51:14.003Z"
         },
         {
           "book": "espnbet",
           "line": 237.5,
           "odds": "-110",
-          "updated_at": "2026-12-23T13:35:18.000Z"
+          "updated_at": "2026-12-23T22:48:53.000Z"
         },
         {
           "book": "fanduel",
           "line": 235.5,
           "odds": "-114",
-          "updated_at": "2026-12-23T13:37:24.171Z"
+          "updated_at": "2026-12-23T22:51:19.537Z"
         }
       ],
       "event_id": "yt0tb1w2gx3NhXEfys0a",
