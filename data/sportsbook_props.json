@@ -1,6 +1,6 @@
 {
   "source": "SportsGameOdds",
-  "updated_at": "2026-12-24T22:47:40.879751+00:00",
+  "updated_at": "2026-12-25T05:51:51.715848+00:00",
   "status": "ok",
   "players": {
     "gibbs": {
@@ -16,37 +16,37 @@
           "book": "betmgm",
           "line": 107.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:47:04.923Z"
+          "updated_at": "2026-12-25T05:51:43.328Z"
         },
         {
           "book": "bovada",
           "line": 110.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:24:24.000Z"
+          "updated_at": "2026-12-25T05:27:48.000Z"
         },
         {
           "book": "caesars",
           "line": 108.5,
           "odds": "-114",
-          "updated_at": "2026-12-24T22:32:56.000Z"
+          "updated_at": "2026-12-25T05:45:57.000Z"
         },
         {
           "book": "draftkings",
           "line": 110.5,
           "odds": "-111",
-          "updated_at": "2026-12-24T22:47:23.762Z"
+          "updated_at": "2026-12-25T05:51:40.079Z"
         },
         {
           "book": "espnbet",
           "line": 109.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:29:49.000Z"
+          "updated_at": "2026-12-25T05:38:13.000Z"
         },
         {
           "book": "fanduel",
           "line": 108.5,
           "odds": "-114",
-          "updated_at": "2026-12-24T22:47:22.108Z"
+          "updated_at": "2026-12-25T05:51:19.019Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -55,47 +55,47 @@
     "goff": {
       "market_name": "Jared Goff Passing Yards Over/Under",
       "stat": "passing_yards",
-      "consensus_line": 259.5,
-      "fair_line": 259.5,
+      "consensus_line": 260.5,
+      "fair_line": 260.5,
       "book_consensus_line": 257.5,
-      "fair_odds": "+108",
+      "fair_odds": "+104",
       "book_odds": "-107",
       "books": [
         {
           "book": "betmgm",
           "line": 257.5,
           "odds": "-105",
-          "updated_at": "2026-12-24T22:47:04.923Z"
+          "updated_at": "2026-12-25T05:51:43.328Z"
         },
         {
           "book": "bovada",
           "line": 255.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:24:24.000Z"
+          "updated_at": "2026-12-25T05:27:48.000Z"
         },
         {
           "book": "caesars",
-          "line": 255.5,
+          "line": 256.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:32:57.000Z"
+          "updated_at": "2026-12-25T05:45:57.000Z"
         },
         {
           "book": "draftkings",
           "line": 255.5,
           "odds": "-113",
-          "updated_at": "2026-12-24T22:47:23.762Z"
+          "updated_at": "2026-12-25T05:51:40.079Z"
         },
         {
           "book": "espnbet",
           "line": 259.5,
           "odds": "-110",
-          "updated_at": "2026-12-24T22:29:49.000Z"
+          "updated_at": "2026-12-25T05:38:13.000Z"
         },
         {
           "book": "fanduel",
           "line": 257.5,
           "odds": "-114",
-          "updated_at": "2026-12-24T22:47:22.108Z"
+          "updated_at": "2026-12-25T05:51:19.019Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -106,33 +106,39 @@
       "stat": "receiving_yards",
       "consensus_line": 79.5,
       "fair_line": 79.5,
-      "book_consensus_line": 74.5,
-      "fair_odds": "+144",
-      "book_odds": "-115",
+      "book_consensus_line": 73.5,
+      "fair_odds": "+142",
+      "book_odds": "-114",
       "books": [
         {
           "book": "bovada",
-          "line": 72.5,
+          "line": 73.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:24:24.000Z"
+          "updated_at": "2026-12-25T05:27:48.000Z"
+        },
+        {
+          "book": "caesars",
+          "line": 73.5,
+          "odds": "-114",
+          "updated_at": "2026-12-25T05:45:57.000Z"
         },
         {
           "book": "draftkings",
-          "line": 72.5,
-          "odds": "-114",
-          "updated_at": "2026-12-24T22:47:23.762Z"
+          "line": 73.5,
+          "odds": "-110",
+          "updated_at": "2026-12-25T05:51:40.079Z"
         },
         {
           "book": "espnbet",
           "line": 74.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:29:49.000Z"
+          "updated_at": "2026-12-25T05:38:13.000Z"
         },
         {
           "book": "fanduel",
           "line": 74.5,
           "odds": "-114",
-          "updated_at": "2026-12-24T22:47:22.108Z"
+          "updated_at": "2026-12-25T05:51:19.019Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -145,43 +151,43 @@
       "fair_line": 242.5,
       "book_consensus_line": 237.5,
       "fair_odds": "+100",
-      "book_odds": "-112",
+      "book_odds": "-110",
       "books": [
         {
           "book": "betmgm",
           "line": 233.5,
           "odds": "-120",
-          "updated_at": "2026-12-24T22:47:04.962Z"
+          "updated_at": "2026-12-25T05:51:43.312Z"
         },
         {
           "book": "bovada",
           "line": 241.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:41:01.000Z"
+          "updated_at": "2026-12-25T05:48:53.000Z"
         },
         {
           "book": "caesars",
           "line": 238.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:42:25.000Z"
+          "updated_at": "2026-12-25T05:49:13.000Z"
         },
         {
           "book": "draftkings",
           "line": 241.5,
-          "odds": "-111",
-          "updated_at": "2026-12-24T22:47:23.539Z"
+          "odds": "-113",
+          "updated_at": "2026-12-25T05:51:42.704Z"
         },
         {
           "book": "espnbet",
           "line": 237.5,
           "odds": "-115",
-          "updated_at": "2026-12-24T22:42:04.000Z"
+          "updated_at": "2026-12-25T05:48:17.000Z"
         },
         {
           "book": "fanduel",
           "line": 235.5,
           "odds": "-113",
-          "updated_at": "2026-12-24T22:47:21.980Z"
+          "updated_at": "2026-12-25T05:51:18.898Z"
         }
       ],
       "event_id": "yt0tb1w2gx3NhXEfys0a",
