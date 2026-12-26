@@ -1,6 +1,6 @@
 {
   "source": "SportsGameOdds",
-  "updated_at": "2026-12-25T22:47:27.014519+00:00",
+  "updated_at": "2026-12-26T05:44:28.246221+00:00",
   "status": "ok",
   "players": {
     "gibbs": {
@@ -8,45 +8,45 @@
       "stat": "rushing_yards",
       "consensus_line": 110.5,
       "fair_line": 110.5,
-      "book_consensus_line": 109.5,
+      "book_consensus_line": 106.5,
       "fair_odds": "+134",
-      "book_odds": "-114",
+      "book_odds": "-113",
       "books": [
         {
           "book": "betmgm",
           "line": 106.5,
           "odds": "-115",
-          "updated_at": "2026-12-25T22:47:13.102Z"
+          "updated_at": "2026-12-26T05:44:02.674Z"
         },
         {
           "book": "bovada",
-          "line": 109.5,
+          "line": 106.5,
           "odds": "-115",
-          "updated_at": "2026-12-25T22:30:12.000Z"
+          "updated_at": "2026-12-26T05:30:18.000Z"
         },
         {
           "book": "caesars",
-          "line": 106.5,
+          "line": 104.5,
           "odds": "-114",
-          "updated_at": "2026-12-25T22:41:06.000Z"
+          "updated_at": "2026-12-26T05:31:31.000Z"
         },
         {
           "book": "draftkings",
-          "line": 109.5,
+          "line": 106.5,
           "odds": "-111",
-          "updated_at": "2026-12-25T22:47:09.945Z"
+          "updated_at": "2026-12-26T05:44:15.465Z"
         },
         {
           "book": "espnbet",
           "line": 104.5,
-          "odds": "-125",
-          "updated_at": "2026-12-25T22:41:15.000Z"
+          "odds": "-120",
+          "updated_at": "2026-12-26T05:30:50.000Z"
         },
         {
           "book": "fanduel",
           "line": 103.5,
           "odds": "-114",
-          "updated_at": "2026-12-25T22:46:57.850Z"
+          "updated_at": "2026-12-26T05:43:54.721Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -65,37 +65,37 @@
           "book": "betmgm",
           "line": 257.5,
           "odds": "-105",
-          "updated_at": "2026-12-25T22:47:13.102Z"
+          "updated_at": "2026-12-26T05:44:02.674Z"
         },
         {
           "book": "bovada",
-          "line": 255.5,
-          "odds": "-115",
-          "updated_at": "2026-12-25T22:30:12.000Z"
+          "line": 257.5,
+          "odds": "-109",
+          "updated_at": "2026-12-26T05:44:06.175Z"
         },
         {
           "book": "caesars",
-          "line": 256.5,
+          "line": 255.5,
           "odds": "-115",
-          "updated_at": "2026-12-25T22:41:06.000Z"
+          "updated_at": "2026-12-26T05:31:31.000Z"
         },
         {
           "book": "draftkings",
           "line": 255.5,
           "odds": "-113",
-          "updated_at": "2026-12-25T22:47:09.945Z"
+          "updated_at": "2026-12-26T05:44:15.465Z"
         },
         {
           "book": "espnbet",
           "line": 259.5,
           "odds": "-110",
-          "updated_at": "2026-12-25T22:41:15.000Z"
+          "updated_at": "2026-12-26T05:30:50.000Z"
         },
         {
           "book": "fanduel",
           "line": 257.5,
           "odds": "-114",
-          "updated_at": "2026-12-25T22:46:57.850Z"
+          "updated_at": "2026-12-26T05:43:54.721Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
@@ -104,93 +104,44 @@
     "amon": {
       "market_name": "Amon-Ra St. Brown Receiving Yards Over/Under",
       "stat": "receiving_yards",
-      "consensus_line": 79.5,
-      "fair_line": 79.5,
+      "consensus_line": 78.5,
+      "fair_line": 78.5,
       "book_consensus_line": 73.5,
-      "fair_odds": "+140",
+      "fair_odds": "+118",
       "book_odds": "-114",
       "books": [
         {
           "book": "bovada",
           "line": 73.5,
           "odds": "-115",
-          "updated_at": "2026-12-25T22:30:12.000Z"
+          "updated_at": "2026-12-26T05:30:18.000Z"
         },
         {
           "book": "caesars",
           "line": 73.5,
           "odds": "-114",
-          "updated_at": "2026-12-25T22:41:06.000Z"
+          "updated_at": "2026-12-26T05:31:31.000Z"
         },
         {
           "book": "draftkings",
           "line": 73.5,
           "odds": "-110",
-          "updated_at": "2026-12-25T22:47:09.945Z"
+          "updated_at": "2026-12-26T05:44:15.465Z"
         },
         {
           "book": "espnbet",
           "line": 74.5,
           "odds": "-115",
-          "updated_at": "2026-12-25T22:41:15.000Z"
+          "updated_at": "2026-12-26T05:30:50.000Z"
         },
         {
           "book": "fanduel",
           "line": 74.5,
           "odds": "-114",
-          "updated_at": "2026-12-25T22:46:57.850Z"
+          "updated_at": "2026-12-26T05:43:54.721Z"
         }
       ],
       "event_id": "RuT8b755og1TqdrudvA2",
-      "start_time": null
-    },
-    "allen": {
-      "market_name": "Josh Allen Passing Yards Over/Under",
-      "stat": "passing_yards",
-      "consensus_line": 207.5,
-      "fair_line": 207.5,
-      "book_consensus_line": 200.5,
-      "fair_odds": "+100",
-      "book_odds": "-115",
-      "books": [
-        {
-          "book": "betmgm",
-          "line": 204.5,
-          "odds": "-115",
-          "updated_at": "2026-12-25T22:47:20.333Z"
-        },
-        {
-          "book": "bovada",
-          "line": 200.5,
-          "odds": "-115",
-          "updated_at": "2026-12-25T22:45:59.000Z"
-        },
-        {
-          "book": "caesars",
-          "line": 205.5,
-          "odds": "-115",
-          "updated_at": "2026-12-25T22:46:12.000Z"
-        },
-        {
-          "book": "draftkings",
-          "line": 206.5,
-          "odds": "-115",
-          "updated_at": "2026-12-25T22:47:20.723Z"
-        },
-        {
-          "book": "espnbet",
-          "line": 204.5,
-          "odds": "-115",
-          "updated_at": "2026-12-25T22:47:00.000Z"
-        },
-        {
-          "book": "fanduel",
-          "line": 207.5,
-          "odds": "-114",
-          "updated_at": "2026-12-25T22:47:20.321Z"
-        }
-      ],
-      "event_id": "yt0tb1w2gx3NhXEfys0a",
       "start_time": null
     }
   }
